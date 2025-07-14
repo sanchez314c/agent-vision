@@ -1,0 +1,83 @@
+# AgentVISION Configuration File
+
+vision:
+  provider: "anthropic"
+  model: "claude-3-7-sonnet-20250219"
+  max_tokens: 2048
+  thinking_budget: 1024
+  temperature: 0.7
+  retry_attempts: 3
+  timeout: 30
+
+screenshot:
+  format: "jpeg"  # Options: jpeg, png
+  quality: 75  # JPEG quality (1-100)
+  max_pixels: 960000  # Maximum pixels (width * height)
+  max_width: 1200
+  max_height: 800
+  capture_method: "mss"  # Options: mss, pyautogui, pyscreenshot
+  save_captures: true
+  captures_dir: "./screenshots"
+
+automation:
+  click_delay: 0.5  # Seconds between click actions
+  type_delay: 0.1  # Seconds between keystrokes
+  screenshot_after_action: true
+  verify_actions: true
+  max_retry_attempts: 3
+  coordinate_scaling: true
+  
+audio:
+  recognition:
+    provider: "whisper"
+    model: "tiny"  # Options: tiny, base, small, medium, large
+    language: "en"
+    energy_threshold: 300
+    pause_threshold: 0.8
+    phrase_threshold: 0.3
+  synthesis:
+    provider: "system"  # Options: system, sesame
+    voice: "default"
+    rate: 200
+    volume: 0.9
+
+ui:
+  mode: "compact"  # Options: fullscreen, compact, headless
+  theme: "dark"  # Options: dark, light, auto
+  show_visualization: true
+  show_command_history: true
+  max_history_items: 50
+
+logging:
+  level: "INFO"  # Options: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  file: "./logs/agentvision.log"
+  max_size: "10MB"
+  backup_count: 5
+  format: "structured"  # Options: structured, simple
+
+performance:
+  cache_models: true
+  cache_screenshots: true
+  cleanup_interval: 300  # Seconds
+  max_memory_usage: "2GB"
+  
+features:
+  wake_word: "hey vision"
+  continuous_listening: false
+  auto_retry_failed: true
+  learn_from_usage: false
+  plugin_support: false
+
+security:
+  require_confirmation: false
+  allowed_applications: []  # Empty = all allowed
+  blocked_applications: []
+  max_command_length: 500
+  sanitize_inputs: true
+
+paths:
+  models_dir: "./models"
+  plugins_dir: "./plugins"
+  logs_dir: "./logs"
+  temp_dir: "./tmp"
+  cache_dir: "./.cache"
