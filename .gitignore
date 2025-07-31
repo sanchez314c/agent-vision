@@ -1,0 +1,149 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Poetry
+poetry.lock
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+.Spotlight-V100
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# ML/AI
+*.pth
+*.h5
+*.pkl
+*.joblib
+models/
+checkpoints/
+
+# Screenshots and temporary files
+screenshots/
+*.jpg
+*.jpeg
+*.png
+!icon.png
+!Screenshot*.png
+ocr/
+tmp/
+temp/
+
+# Audio files
+*.wav
+*.mp3
+*.m4a
+
+# Local backup archives
+backup/
+archive/
+*.zip
+*.tar.gz
+
+# Application specific
+app.pid
+*.lock
+
+# Research and experiments
+research/
+experiments/
+_trash/
+
+# Documentation build
+docs/_build/
+site/archive/
+legacy/
+
+# Python compiled files
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+
+# Test coverage
+coverage/
+.coverage
+htmlcov/
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Serena MCP
+.serena/
+
+# Dev folder
+dev/
+
+# Backup files
+*.backup.*
+
